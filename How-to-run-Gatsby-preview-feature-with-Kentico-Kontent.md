@@ -1,7 +1,7 @@
 1. Fork [gatsby-starter-kontent](https://github.com/Kentico/gatsby-starter-kontent) repository and switch to "preview-functionality" branch.
 2. Create a new project in https://app.kontent.ai/.
 3. Go to [Kontent Template Manager](https://kentico.github.io/kontent-template-manager/migrate-content-items) and import our sample project (479c94ca-8760-00f5-6b07-15d19b791204) into your project. This project contains a registered Gatsby preview functionality on `Speaking engagement`.
-4. Get projectId and preview Delviery API key of this project and us it in gatsby-config.js in deliveryClientConfig section in format like:
+4. Get projectId and preview Delviery API key of this project and us it in _gatsby-config.js_ in `deliveryClientConfig` section in format like:
 ```Javascript
 deliveryClientConfig: {
   projectId: '<Project Id>',
